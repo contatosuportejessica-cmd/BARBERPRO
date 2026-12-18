@@ -1187,7 +1187,6 @@ function viewPerfil(){
   h += '<div class="sec-head"><h3>Aplicativo</h3></div><div class="menu-list">' +
     menuItem('download','Instalar o BarberPro no celular','Ícone na tela inicial, abre em tela cheia','data-act="install"') +
     menuItem('key','Alterar minha senha','Confirme pela pergunta secreta','data-act="changePass"') +
-    menuItem('star','Página de vendas','Veja como o BarberPro é apresentado para vender','data-act="sales"') +
   '</div>';
   if(hasExamples(d)){
     h += '<div class="sec-head"><h3>Dados de exemplo</h3></div><div class="menu-list">' +
@@ -1232,7 +1231,6 @@ function handleAct(act){
   else if(act==='novoProd') prodSheet(null);
   else if(act==='novoBar') barSheet(null);
   else if(act==='novoRot') roteiroSheet(null);
-  else if(act==='sales') showSales();
   else if(act==='install') showInstall(true);
   else if(act==='changePass') changePassSheet();
   else if(act==='editShop') shopSheet();
